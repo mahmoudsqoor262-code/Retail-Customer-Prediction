@@ -1,0 +1,7 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+# Local copy of the public UCI dataset
+Online Retail.xlsx
